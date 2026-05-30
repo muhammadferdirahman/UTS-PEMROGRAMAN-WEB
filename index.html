@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>CV Muhammad Ferdi Rahman</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+
+    <div class="foto">
+      <img src="img/foto.jpg" alt="Muhammad Ferdi Rahman">
+    </div>
+
+    <h1>Muhammad Ferdi Rahman</h1>
+
+    <p>Mahasiswa Teknologi Informasi</p>
+    <p>NIM : 240131065</p>
+    <p>Semester 4</p>
+
+    <div class="menu">
+      <a href="#ringkasan">Ringkasan</a>
+      <a href="#keahlian">Keahlian</a>
+      <a href="#pendidikan">Pendidikan</a>
+      <a href="#project">Project</a>
+      <a href="#lokasi">Info</a>
+      <a href="#kontak">Kontak</a>
+    </div>
+
+  </header>
+
+  <div class="container">
+
+    <!-- RINGKASAN -->
+    <section class="card" id="ringkasan">
+      <h2>Ringkasan</h2>
+      <p>
+        Saya mahasiswa Teknologi Informasi yang suka coding dan desain web.
+      </p>
+    </section>
+
+    <!-- KEAHLIAN -->
+    <section class="card" id="keahlian">
+      <h2>Keahlian Saya</h2>
+
+      <div class="skills">
+        <div class="skill-box">HTML</div>
+        <div class="skill-box">CSS</div>
+        <div class="skill-box">C#</div>
+        <div class="skill-box">Visual Studio</div>
+        <div class="skill-box">Flutter</div>
+      </div>
+    </section>
+
+    <!-- PENDIDIKAN -->
+    <section class="card" id="pendidikan">
+      <h2>Riwayat Pendidikan</h2>
+
+      <table>
+        <tr><th>Jenjang</th><th>Sekolah</th><th>Tahun</th></tr>
+        <tr><td>SD</td><td>SD Negeri</td><td>2012-2018</td></tr>
+        <tr><td>SMP</td><td>SMP Negeri</td><td>2018-2021</td></tr>
+        <tr><td>SMA</td><td>SMA Negeri</td><td>2021-2024</td></tr>
+        <tr><td>Kuliah</td><td>Universitas Sapta Mandiri</td><td>2024-sekarang</td></tr>
+      </table>
+    </section>
+
+    <!-- PROJECT -->
+    <section class="card" id="project">
+
+      <h2>Project Saya</h2>
+
+      <div class="project">
+
+        <!-- PROJECT 1 -->
+        <div class="project-box">
+          <div class="project-header">Pengadministrasi Umum</div>
+          <div class="project-body">
+
+            <img src="img/admin.jpg" alt="Admin"
+              style="width:100%; border-radius:10px; margin-bottom:10px;">
+
+            <p>Sistem administrasi kantor digital.</p>
+
+          </div>
+        </div>
+
+        <!-- PROJECT 2 (UMKM FIX) -->
+        <div class="project-box">
+          <div class="project-header">Edukasi UMKM</div>
+          <div class="project-body">
+
+            <!-- FIX IMAGE UMKM -->
+            <img src="umkm.jpg" alt="Edukasi UMKM"
+                 onerror="this.onerror=null;this.src='https://via.placeholder.com/400x250?text=UMKM+Tidak+Ditemukan';"
+                 style="width:100%; border-radius:10px; margin-bottom:10px;">
+
+            <p>
+              Media edukasi untuk pelaku UMKM digital.
+            </p>
+
+            <ul>
+              <li>Digital marketing</li>
+              <li>Manajemen usaha</li>
+              <li>Pelatihan online</li>
+            </ul>
+
+          </div>
+        </div>
+
+        <!-- PROJECT 3 -->
+        <div class="project-box">
+          <div class="project-header">Surat Masuk & Keluar</div>
+          <div class="project-body">
+
+            <img src="img/surat.jpg" alt="Surat"
+              style="width:100%; border-radius:10px; margin-bottom:10px;">
+
+            <p>Sistem pencatatan surat kantor.</p>
+
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- LOKASI -->
+    <section class="card" id="lokasi">
+      <h2>Domisili Saya</h2>
+
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15945.182802119298!2d115.43598573592581!3d-2.407830522243921"
+        height="400"
+        style="border:0; width:100%; border-radius:10px;">
+      </iframe>
+
+      <p>📍 Riwa, Kalimantan Selatan</p>
+    </section>
+
+    <!-- KONTAK -->
+    <section class="card" id="kontak">
+      <h2>Hubungi Saya</h2>
+
+      <form>
+        <input type="text" placeholder="Nama">
+        <input type="email" placeholder="Email">
+        <textarea rows="5" placeholder="Pesan"></textarea>
+
+        <button type="submit">Kirim</button>
+      </form>
+    </section>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2026 - Muhammad Ferdi Rahman | TI Semester 4
+  </footer>
+
+</body>
+</html>
